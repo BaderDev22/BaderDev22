@@ -1,16 +1,24 @@
-## Hi there 👋
+# Bader Al-Mothlim
+Data Analytics Engineer | SQL • dbt • PostgreSQL • Power BI
 
-<!--
-**BaderDev22/BaderDev22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I focus on building analytics-ready datasets and reporting layers that transform operational data into decision-support systems.
 
-Here are some ideas to get you started:
+My work centers around:
+- analytics warehousing
+- data modeling for reporting
+- operational and sales analytics
+- building refreshable BI datasets
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently strengthening skills in analytics engineering practices including dbt modeling, data quality testing, and workflow automation.
+
+## Tech Stack
+SQL • PostgreSQL • dbt • Power BI • Python • Git
+
+## Focus Areas
+- Analytics Engineering
+- Data Modeling
+- Reporting Pipelines
+- KPI Design & Operational Analytics
+
+📍 Riyadh, Saudi Arabia  
+📫 bader.almothlim@outlook.com
